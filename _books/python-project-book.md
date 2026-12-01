@@ -19,8 +19,9 @@ target_audience: "Python programmers who have learned the basics and want to app
 purchase_links:
   amazon: "https://www.amazon.com/Python-Project-Book-Build-Games/dp/1918722021/"
   publisher: "https://shop.ingramspark.com/b/084?params=sLc97dJGn017K5rpqbDzShQl8CulgQLZPFclDvkW0B1"
-# sample_chapters:
-  # - "Chapter 1: Chapter Title"
+sample_chapters:
+   - title: "Chapter 7: Securing the Ansible"
+     file: "/assets/samples/The-Python-Project-Book-Sample.pdf"
 # reviews:
 #  - quote: "Review text"
     # reviewer: "Reviewer Name"
