@@ -20,7 +20,8 @@ purchase_links:
   amazon: "https://www.amazon.com/Assembly-Arithmetic-Algorithms-16-Bit-DOS/dp/1918722080/"
   publisher: "https://shop.ingramspark.com/b/084?params=PBVrgDxSZGWbRp8IXAoB2FxwEZ1ESstygTtVLuBtp8D"
 # sample_chapters:
-  # - "Chapter 1: Chapter Title"
+  # - title: "Chapter 1: Chapter Title"
+  #   file: "/assets/samples/book-slug-ch1.pdf"
 #reviews:
   #- quote: ""
     # reviewer: ""

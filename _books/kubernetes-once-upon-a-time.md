@@ -20,7 +20,8 @@ purchase_links:
   amazon: "https://www.amazon.com/Kubernetes-Once-Upon-Time-Orchestration/dp/1918722013/"
   publisher: "https://shop.ingramspark.com/b/084?params=jIubp9oCk6VWvnZLcRaNpJAJTY3gAI0wNlZsiAf3pgK"
 # sample_chapters:
-  # - "Chapter 1: Chapter Title"
+  # - title: "Chapter 1: Chapter Title"
+  #   file: "/assets/samples/book-slug-ch1.pdf"
 # reviews:
 #  - quote: "Review text"
     # author: "Reviewer Name"

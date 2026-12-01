@@ -547,10 +547,12 @@ purchase_links:
   amazon: "https://amazon.com/dp/example"
   publisher: "/contact"
 
-# Sample Chapters (optional)
+# Sample Chapters (optional) - files go in assets/samples/
 sample_chapters:
-  - "Chapter 3: Core Concepts"
-  - "Chapter 7: Advanced Patterns"
+  - title: "Chapter 3: Core Concepts"
+    file: "/assets/samples/book-slug-ch3.pdf"
+  - title: "Chapter 7: Advanced Patterns"
+    file: "/assets/samples/book-slug-ch7.pdf"
 
 # Reviews (optional)
 reviews:
@@ -612,7 +614,7 @@ Author biography and credentials.
 | `topics` | List | Key topics/keywords |
 | `target_audience` | String | Intended readers |
 | `purchase_links` | Object | Links to purchase (amazon, publisher, etc.) |
-| `sample_chapters` | List | Available sample chapter titles |
+| `sample_chapters` | List | Sample chapters, each with a `title` and a `file` path (see [Adding Sample Chapters](#adding-sample-chapters)) |
 | `reviews` | List | Book reviews with quote, author, rating |
 | `featured` | Boolean | Display on homepage (default: false) |
 
@@ -635,6 +637,22 @@ Author biography and credentials.
    ```
 
 > **Note on resolution**: DPI/PPI settings have no effect on web display — only pixel dimensions matter. Export at 600×900px regardless of what DPI GIMP shows.
+
+### Adding Sample Chapters
+
+1. **Save the file to assets** (PDF recommended, named after the book's slug):
+   ```bash
+   cp chapter1.pdf assets/samples/your-book-ch1.pdf
+   ```
+
+2. **Reference in front matter** (one entry per sample):
+   ```yaml
+   sample_chapters:
+     - title: "Chapter 1: Chapter Title"
+       file: "/assets/samples/your-book-ch1.pdf"
+   ```
+
+Each sample appears as a button under the purchase buttons on the book's page and opens in a new tab. Entries without a `file` are skipped. `file` can also be a full URL to a file hosted elsewhere.
 
 ### Book Filtering Integration
 
