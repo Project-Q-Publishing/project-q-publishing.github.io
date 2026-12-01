@@ -21,8 +21,9 @@ target_audience: "Target readers"
 purchase_links:
   amazon: "https://amazon.com/dp/example"
   publisher: "/contact"
-sample_chapters:
-  - "Chapter 1: Chapter Title"
+sample_chapters:  # Files go in /assets/samples/
+  - title: "Chapter 1: Chapter Title"
+    file: "/assets/samples/book-slug-ch1.pdf"
 reviews:
   - quote: "Review text"
     author: "Reviewer Name"

@@ -366,6 +366,24 @@
   }
 }
 
+// Book detail page sample chapter links
+.book > .book-header .book-samples {
+  margin-bottom: $spacing-md;
+
+  .book-samples-label {
+    margin-bottom: $spacing-sm;
+    font-weight: $font-weight-semibold;
+    color: $text-secondary;
+  }
+
+  .book-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: $spacing-sm;
+    margin-bottom: 0;
+  }
+}
+
 // Book detail page bottom CTA
 .book-cta {
   margin: $spacing-xl 0;

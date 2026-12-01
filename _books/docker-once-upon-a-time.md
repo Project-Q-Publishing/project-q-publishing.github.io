@@ -19,7 +19,8 @@ purchase_links:
    amazon: "https://www.amazon.com/dp/B0H12YRR8J/"
    publisher: "https://shop.ingramspark.com/b/084?params=KNLuMKSiE6ZhAzIeIyIzezP91DzY0wyFKP8Q9r8pVWS"
 # sample_chapters:
-  # - "Chapter 1: Chapter Title"
+  # - title: "Chapter 1: Chapter Title"
+  #   file: "/assets/samples/book-slug-ch1.pdf"
 # reviews:
 #  - quote: "Review text"
     # author: "Reviewer Name"

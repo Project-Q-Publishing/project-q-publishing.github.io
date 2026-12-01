@@ -51,6 +51,19 @@ layout: default
           {% endif %}
         </div>
       {% endif %}
+
+      {% if page.sample_chapters %}
+        <div class="book-samples">
+          <p class="book-samples-label">Read a free sample:</p>
+          <div class="book-actions">
+            {% for sample in page.sample_chapters %}
+              {% if sample.file %}
+                <a href="{{ sample.file | relative_url }}" class="btn btn-secondary" target="_blank" rel="noopener">{{ sample.title | default: "Sample Chapter" }}</a>
+              {% endif %}
+            {% endfor %}
+          </div>
+        </div>
+      {% endif %}
     </div>
   </header>
 
